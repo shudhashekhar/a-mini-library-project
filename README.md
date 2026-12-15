@@ -1,5 +1,5 @@
 # mini-library-project
-this is a mini library project that me and my friend with some support made in our high school.
+this is a mini library project that me and my friend made in our high school.
 
 
 please before running the web app do these requisites:
